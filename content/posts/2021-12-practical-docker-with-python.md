@@ -21,7 +21,7 @@ Looking back at the book, it had received good feedback, has been cited in diffe
 The second edition, much like the first edition, targets people who are new to containerization and want a guided approach to containerizing their application. I start with setting up a Python telegram bot, building and running it as a program, and then continue containerizing the same bot, starting with steps to build the Dockerfile, adding volumes for persisting the data, setting up Docker networks for container networking, and finally multi-container orchestration with Docker Compose. 
 
 
-{{< fancybox "https://i.sathyabh.at/ss" "practical-docker-with-python-2e.jpg" "Holding my copy of my book - Practical Docker with Python" "Practical Docker with Python" >}}
+{{< figure src="https://i.sathyabh.at/ss/practical-docker-with-python-2e.jpg" alt="Holding my copy of my book - Practical Docker with Python" caption="Holding my copy of my book - Practical Docker with Python" >}}
 
 What's new in this edition is a blurb on getting started with [Windows Subsystem for Linux 2(WSL2)](https://docs.microsoft.com/en-us/windows/wsl/about), an entire chapter dedicated to Continuous Integration, and how a container image becomes from being a local thing to being deployed on an orchestrator like Kubernetes. Writing about Kubernetes was the hardest thing - entire books have been written on it and I certainly didn't want to focus on it, but I hope it gives a taste of what you can do with k8s.
 

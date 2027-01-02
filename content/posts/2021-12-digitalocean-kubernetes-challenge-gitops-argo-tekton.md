@@ -107,11 +107,11 @@ In the case of the application, a Tekton Event Listener is listening to a WebHoo
 
 Let's see how the Argo CD UI looks like post-deploy:
 
-{{< fancybox "https://i.sathyabh.at/ss/dok8s" "argo-pipeline.png" "The Tekton Pipeline setup with Argo CD" "GitOps with Kubernetes and Argo CD " >}}
+{{< figure src="https://i.sathyabh.at/ss/dok8s/argo-pipeline.png" alt="The Tekton Pipeline setup with Argo CD" caption="The Tekton Pipeline setup with Argo CD" >}}
 
-{{< fancybox "https://i.sathyabh.at/ss/dok8s" "argo-app-deploy-start.png" "Argo CD starting deploy of the app" "GitOps with Kubernetes and Argo CD " >}}
+{{< figure src="https://i.sathyabh.at/ss/dok8s/argo-app-deploy-start.png" alt="Argo CD starting deploy of the app" caption="Argo CD starting deploy of the app" >}}
 
-{{< fancybox "https://i.sathyabh.at/ss/dok8s" "argo-app-deploy.png" "Argo CD finishing deploy of the app with the new pod coming healthy" "GitOps with Kubernetes and Argo CD" >}}
+{{< figure src="https://i.sathyabh.at/ss/dok8s/argo-app-deploy.png" alt="Argo CD finishing deploy of the app with the new pod coming healthy" caption="Argo CD finishing deploy of the app with the new pod coming healthy" >}}
 
 ## Setting up the Kubernetes Cluster 
 
