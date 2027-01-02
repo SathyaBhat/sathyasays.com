@@ -11,7 +11,7 @@ tags = ["aws", "finops", "kubernetes", "s3", "genai", "year-in-review"]
 
 +++
 
-_Thumbnail Photo by [Immo Wegmann](https://unsplash.com/@tinkerman?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/photos/silver-and-gold-round-coins-lLRm3S-7Kfw?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
+_Thumbnail Photo by [Immo Wegmann](https://unsplash.com/@tinkerman?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/photos/silver-and-gold-round-coins-lLRm3S-7Kfw?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)_
 
 It's that time of the year again where everyone looks back at what they did. I don't usually write these, but 2026 was a busy year and I figured it'd be nice to write it all down before I forget. Most of my work this year revolved around one theme - cloud cost efficiency. A lot of my year was spent finding those inefficiencies and, more importantly, building things so that other people could find them too.
 
