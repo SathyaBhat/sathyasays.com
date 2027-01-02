@@ -3,7 +3,7 @@
 title = "2026: A Year of Chasing Bytes and Dollars"
 author = "Sathyajith Bhat"
 type = "post"
-date = 2026-12-20
+date = 2027-01-01"
 url = "2026-year-in-review"
 summary = "A look back at what I worked on in 2026 - cloud cost visibility, storage cleanups, Kubernetes migrations, perf testing and a whole lot of Claude."
 categories = ["Cloud"]
