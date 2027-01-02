@@ -96,7 +96,7 @@ Outside the technical work, I ran our team's sprints as scrum master for most of
 On the community side:
 
 - I attended the AWS Heroes Summit in Seattle for the third time. It's always great to catch up with the other Heroes and hear directly from the service teams.
-- I gave a talk on cloud cost efficiency at re:Invent 2026.
+- I gave [a talk on cloud cost efficiency](/talks/reinvent-2026-ind3337-ttd-cloud-journey/) at re:Invent 2026.
 - I gave an internal talk called "Firehose: Saving a Penny", about where cloud money actually goes.
 - I helped with hiring for a Staff Product Manager role, and spent time mentoring a teammate on the path from Senior to Staff engineer.
 
