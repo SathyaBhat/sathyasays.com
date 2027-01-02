@@ -18,6 +18,8 @@ tags:
 
 [S3 Storage Lens](https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage_lens.html) is an analytics feature that gives you organization-wide visibility into your S3 storage usage and activity. It aggregates metrics across all your buckets — storage size, object counts, request patterns — and presents them in a dashboard. You can scope it to specific accounts, regions, or buckets, and it updates daily.
 
+!["S3 Storage Lens dashboard snapshot showing total storage, object count, and data protection metrics"](storage-lens-dashboard.png)
+
 Out of the box, the free tier gives you 28 usage metrics covering things like total storage bytes, object counts, and bucket-level summaries. That's enough for a general overview, but not much more.
 
 ### Storage Lens Advanced Metrics
