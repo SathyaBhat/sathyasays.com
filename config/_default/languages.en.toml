@@ -1,5 +1,5 @@
-languageCode = "en"
-languageName = "English"
+locale = "en"
+label = "English"
 weight = 1
 
 [params]
@@ -10,7 +10,7 @@ weight = 1
   logo = "https://i.sathyabh.at/sathyabhat.jpeg"
   description = "Opinions, thoughts and tutorials on Cloud, DevOps, Linux and Technology by Sathyajith Bhat."
 
-[author]
+[params.author]
   name = "Sathyajith Bhat"
   image = "https://i.sathyabh.at/sathyabhat.jpeg"
   headline = "Author, AWS Container Hero and DevOps Specialist."
