@@ -1,14 +1,12 @@
-`
 +++
 title = "2026: A Year of Chasing Bytes and Dollars"
 author = "Sathyajith Bhat"
 type = "post"
-date = 2027-01-01"
+date = "2027-01-01"
 url = "2026-year-in-review"
 summary = "A look back at what I worked on in 2026 - cloud cost visibility, storage cleanups, Kubernetes migrations, perf testing and a whole lot of Claude."
 categories = ["Cloud"]
-tags = ["aws", "finops", "kubernetes", "s3", "genai", "year-in-review"]
-
+tags = ["aws", "finops", "kubernetes", "s3", "year-in-review"]
 +++
 
 _Thumbnail Photo by [Immo Wegmann](https://unsplash.com/@tinkerman?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/photos/silver-and-gold-round-coins-lLRm3S-7Kfw?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)_
