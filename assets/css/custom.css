@@ -1,0 +1,12 @@
+/* Underline links in article text. The noir-aa link colour passes contrast against the
+   background but is close to the body text colour, so colour alone doesn't mark a link. */
+.prose :where(a):not(:where([class~="not-prose"], [class~="not-prose"] *)) {
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(var(--color-primary-600), 0.6);
+}
+
+.dark .prose :where(a):not(:where([class~="not-prose"], [class~="not-prose"] *)) {
+  text-decoration-color: rgba(var(--color-primary-400), 0.6);
+}
